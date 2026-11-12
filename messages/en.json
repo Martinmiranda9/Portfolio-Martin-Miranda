@@ -211,6 +211,11 @@
     "title": "Licenses & Certifications",
     "caption": "Professional development and credentials.",
     "items": {
+      "aws-architect": {
+        "name": "AWS Solutions Architect - Fundamentals of Architecting on AWS",
+        "institution": "Amazon Web Services (AWS)",
+        "date": "Sep 2026"
+      },
       "claude-code": {
         "name": "Claude Code in Action",
         "institution": "Anthropic",

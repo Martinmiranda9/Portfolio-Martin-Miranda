@@ -18,6 +18,13 @@ type Certification = {
 
 const CERTIFICATIONS: Certification[] = [
   {
+    id: "aws-architect",
+    name: "AWS Solutions Architect - Fundamentals of Architecting on AWS",
+    institution: "Amazon Web Services (AWS)",
+    date: "Sep 2026",
+    logo: "/icons/certs/aws.svg",
+  },
+  {
     id: "claude-code",
     name: "Claude Code in Action",
     institution: "Anthropic",
@@ -36,35 +43,35 @@ const CERTIFICATIONS: Certification[] = [
     name: "Foundations of Prompt Engineering",
     institution: "Amazon Web Services (AWS)",
     date: "May 2025",
-    logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrX7yoCF0oIOFUDibu9uchgeyihc1pRCUOcQ&s",
+    logo: "/icons/certs/aws.svg",
   },
   {
     id: "n8n",
     name: "N8N Automation",
     institution: "Universidad Nacional de Córdoba",
     date: "Jan 2026",
-    logo: "https://agro.unc.edu.ar/wp-content/uploads/2024/03/Logo-UNC-azul.png",
+    logo: "/icons/certs/unc.svg",
   },
   {
     id: "python-cisco",
     name: "Python Programming",
     institution: "Cisco Networking Academy",
     date: "Aug 2022",
-    logo: "https://thumbs.dreamstime.com/b/cisco-logo-editorial-ilustrativo-sobre-fondo-blanco-icono-vectorial-logotipos-iconos-conjunto-redes-sociales-banner-plano-vectores-210442411.jpg",
+    logo: "/icons/certs/cisco.svg",
   },
   {
     id: "gestion-comercial",
     name: "Business Management",
     institution: "Universidad Nacional de Córdoba",
     date: "",
-    logo: "https://agro.unc.edu.ar/wp-content/uploads/2024/03/Logo-UNC-azul.png",
+    logo: "/icons/certs/unc.svg",
   },
   {
     id: "data-analytics",
     name: "Data Analytics",
     institution: "Coderhouse",
     date: "Jan 2021",
-    logo: "https://derecho.uncuyo.edu.ar/cache/457c6385eeb7036851e1ebb12b10ab0b_732_1296.jpg",
+    logo: "/icons/certs/coderhouse.png",
   },
 ];
 
