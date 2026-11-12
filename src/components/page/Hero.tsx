@@ -87,6 +87,15 @@ export function Hero() {
                   <span className="font-display font-medium text-foreground">
                     {t("bio2_kw_ai")}
                   </span>
+                  {t("bio2_c2")}
+                  <span className="font-display font-medium text-foreground">
+                    {t("bio2_kw_tool")}
+                  </span>
+                  {t("bio2_c3")}
+                  <span className="font-display font-medium text-foreground">
+                    {t("bio2_kw_sdd")}
+                  </span>
+                  {t("bio2_c4")}
                   {t("bio2_d")}
                   <span className="font-display font-medium text-foreground">
                     Backend
