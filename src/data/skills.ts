@@ -6,69 +6,63 @@ export interface Skill {
 export const techStackTopRow: Skill[] = [
   {
     name: "TypeScript",
-    iconUrl: "https://api.iconify.design/logos:typescript-icon.svg",
+    iconUrl: "/icons/stack/typescript-icon.svg",
   },
-  { name: "Python", iconUrl: "https://api.iconify.design/logos:python.svg" },
+  { name: "Python", iconUrl: "/icons/stack/python.svg" },
   {
     name: "JavaScript",
-    iconUrl: "https://api.iconify.design/logos:javascript.svg",
+    iconUrl: "/icons/stack/javascript.svg",
   },
 
   {
     name: "PostgreSQL",
-    iconUrl: "https://api.iconify.design/logos:postgresql.svg",
+    iconUrl: "/icons/stack/postgresql.svg",
   },
-  { name: "MySQL", iconUrl: "https://api.iconify.design/logos:mysql-icon.svg" },
+  { name: "MySQL", iconUrl: "/icons/stack/mysql-icon.svg" },
   {
     name: "MongoDB",
-    iconUrl: "https://api.iconify.design/logos:mongodb-icon.svg",
+    iconUrl: "/icons/stack/mongodb-icon.svg",
   },
   {
     name: "Docker",
-    iconUrl: "https://api.iconify.design/logos:docker-icon.svg",
+    iconUrl: "/icons/stack/docker-icon.svg",
   },
-  { name: "Git", iconUrl: "https://api.iconify.design/logos:git-icon.svg" },
+  { name: "Git", iconUrl: "/icons/stack/git-icon.svg" },
   {
     name: "Postman",
-    iconUrl: "https://api.iconify.design/logos:postman-icon.svg",
+    iconUrl: "/icons/stack/postman-icon.svg",
   },
   {
     name: "Power BI",
-    iconUrl:
-      "https://api.iconify.design/simple-icons:powerbi.svg?color=%23f2c811",
+    iconUrl: "/icons/stack/powerbi.svg",
   },
 ];
 
 export const techStackBottomRow: Skill[] = [
   {
     name: "Next.js",
-    iconUrl: "https://api.iconify.design/logos:nextjs-icon.svg",
+    iconUrl: "/icons/stack/nextjs-icon.svg",
   },
-  { name: "React", iconUrl: "https://api.iconify.design/logos:react.svg" },
+  { name: "React", iconUrl: "/icons/stack/react.svg" },
   {
     name: "Angular",
-    iconUrl: "https://api.iconify.design/logos:angular-icon.svg",
+    iconUrl: "/icons/stack/angular-icon.svg",
   },
-  { name: ".NET", iconUrl: "https://api.iconify.design/logos:dotnet.svg" },
+  { name: ".NET", iconUrl: "/icons/stack/dotnet.svg" },
   {
     name: "Node.js",
-    iconUrl: "https://api.iconify.design/logos:nodejs-icon.svg",
+    iconUrl: "/icons/stack/nodejs-icon.svg",
   },
   {
     name: "Tailwind CSS",
-    iconUrl: "https://api.iconify.design/logos:tailwindcss-icon.svg",
+    iconUrl: "/icons/stack/tailwindcss-icon.svg",
   },
   {
     name: "Framer Motion",
-    iconUrl: "https://api.iconify.design/logos:framer.svg",
+    iconUrl: "/icons/stack/framer.svg",
   },
   {
     name: "Claude",
-    iconUrl:
-      "https://api.iconify.design/simple-icons:anthropic.svg?color=%23d97757",
-  },
-  {
-    name: "OpenAI",
-    iconUrl: "https://api.iconify.design/logos:openai-icon.svg",
+    iconUrl: "/icons/stack/anthropic.svg",
   },
 ];
