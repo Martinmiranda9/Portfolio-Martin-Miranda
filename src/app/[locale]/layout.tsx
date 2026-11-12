@@ -89,6 +89,10 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: siteConfig.name, url: siteConfig.url }],
   creator: siteConfig.name,
+  icons: {
+    icon: "/icon.png",
+    apple: "/apple-icon.png",
+  },
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
