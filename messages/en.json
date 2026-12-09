@@ -106,6 +106,40 @@
           ]
         }
       },
+      "agronexo": {
+        "title": "AgroNexo",
+        "description": "Product landing page for a platform where farmers find professionals near their fields and run the farm with them in a shared workspace.",
+        "caseStudy": {
+          "challenge": "AgroNexo had to explain a product with several moving parts on a single page: AI-assisted search for professionals, a shared workspace, data entry over WhatsApp, and an AI agent per role. The challenge was to order all of that for a farmer arriving from a phone, without turning the page into a wall of text or promising more than the product actually does.",
+          "approach": "Designed and built the landing page with Next.js and React, laid out with Tailwind CSS and animated with Framer Motion. The page is structured as six numbered blocks that move from problem to product, each with its own visual demo: a search field that types itself, the real farm dashboard, a WhatsApp conversation, and the agent cards per role. Animations fire on viewport entry and typography is served through next/font to avoid layout shifts.",
+          "features": [
+            {
+              "title": "Hero with Rotating Headline",
+              "description": "The headline cycles through agronomists, accountants, lawyers, and investors with a typing effect, showing every profile a farmer can add to the team in a single block."
+            },
+            {
+              "title": "Live Assisted Search",
+              "description": "A search field that types out a real request from the field, illustrating how the AI builds the brief for the professional the farmer needs."
+            },
+            {
+              "title": "Embedded Farm Dashboard",
+              "description": "A full-scale replica of the AgroNexo panel inside the landing page: season, area, crops, recent activity, and task progress, with sample data that stays consistent across every card."
+            },
+            {
+              "title": "WhatsApp Demo",
+              "description": "A phone mockup with a voice note arriving in the farm chat, showing how activities are logged without opening the platform."
+            },
+            {
+              "title": "AI Agents by Discipline",
+              "description": "Three cards explaining how an agent is assigned per discipline, what farm context it works from, and how it drafts orders the farmer confirms."
+            },
+            {
+              "title": "Role-Based Content",
+              "description": "A selector between farmer, agronomist, accountant, lawyer, and investor that swaps the content in place, so each visitor sees what applies to them."
+            }
+          ]
+        }
+      },
       "leyclara": {
         "title": "Ley Clara",
         "description": "AI-powered legal platform that translates complex laws into plain language and provides advanced tools for legal professionals.",

@@ -11,12 +11,13 @@ import { siteConfig } from "@/lib/constants";
 const FEATURED_SLUGS = [
   "vigil-24x7",
   "vivero-quilino",
-  "ley-clara",
+  "agronexo",
   "proyecto-lemanja",
 ];
 
 const SLUG_TO_KEY: Record<string, string> = {
   "vigil-24x7": "vigil",
+  agronexo: "agronexo",
   "ley-clara": "leyclara",
   "vivero-quilino": "vivero",
   "proyecto-lemanja": "lemanja",
