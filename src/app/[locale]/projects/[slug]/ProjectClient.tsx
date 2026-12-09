@@ -10,6 +10,7 @@ import { LanguageToggle } from "@/components/ui/LanguageToggle";
 
 const SLUG_TO_KEY: Record<string, string> = {
   "vigil-24x7": "vigil",
+  agronexo: "agronexo",
   "ley-clara": "leyclara",
   "vivero-quilino": "vivero",
   "proyecto-lemanja": "lemanja",

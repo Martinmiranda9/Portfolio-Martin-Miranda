@@ -106,6 +106,40 @@
           ]
         }
       },
+      "agronexo": {
+        "title": "AgroNexo",
+        "description": "Landing de producto para una plataforma donde el productor agropecuario encuentra profesionales de su zona y trabaja el campo con ellos en un mismo espacio.",
+        "caseStudy": {
+          "challenge": "AgroNexo tenía que explicar en una sola página un producto con varias piezas: la búsqueda asistida de profesionales, el espacio de trabajo compartido, la carga por WhatsApp y los agentes de IA por rol. El desafío fue ordenar todo eso para un productor agropecuario que entra desde el celular, sin convertir la página en un muro de texto ni prometer más de lo que el producto hace.",
+          "approach": "Diseñé y desarrollé la landing con Next.js y React, maquetada con Tailwind CSS y animada con Framer Motion. La página se estructura en seis bloques numerados que avanzan del problema al producto, cada uno con su propia demo visual: un buscador que se escribe solo, el tablero real del campo, una conversación de WhatsApp y las tarjetas de agentes por rol. Las animaciones se disparan al entrar en viewport y la tipografía se sirve con next/font para evitar saltos de layout.",
+          "features": [
+            {
+              "title": "Hero con titular rotativo",
+              "description": "El título alterna ingenieros agrónomos, contadores, abogados e inversores con un efecto de tipeo, para mostrar en un solo bloque todos los perfiles que el productor puede sumar a su equipo."
+            },
+            {
+              "title": "Búsqueda asistida en vivo",
+              "description": "Un buscador que se escribe solo con una consulta real del campo, para mostrar cómo la IA arma la ficha del profesional que el productor necesita."
+            },
+            {
+              "title": "Tablero del campo embebido",
+              "description": "Réplica a escala real del panel de AgroNexo dentro de la landing: campaña, superficie, cultivos, actividad reciente y avance de labores, con datos de ejemplo consistentes entre todas las tarjetas."
+            },
+            {
+              "title": "Demo de WhatsApp",
+              "description": "Mock de un teléfono con una nota de voz entrando al chat del campo, que ilustra cómo se cargan las actividades sin abrir la plataforma."
+            },
+            {
+              "title": "Agentes de IA por disciplina",
+              "description": "Tres tarjetas que explican cómo se asigna un agente por disciplina, con qué contexto del campo trabaja y cómo prepara borradores que el productor confirma."
+            },
+            {
+              "title": "Contenido por rol",
+              "description": "Un selector entre productor, ingeniero agrónomo, contador, abogado e inversor que cambia el contenido en el lugar, para que cada visitante vea lo suyo."
+            }
+          ]
+        }
+      },
       "leyclara": {
         "title": "Ley Clara",
         "description": "Plataforma legal impulsada por IA que traduce leyes complejas a lenguaje claro y ofrece herramientas avanzadas para profesionales del derecho.",
