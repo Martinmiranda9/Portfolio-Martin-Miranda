@@ -127,6 +127,70 @@ export const projects: Project[] = [
     },
   },
   {
+    title: "AgroNexo · Platform",
+    description:
+      "Farmers and professionals find each other and work in a collaborative space, each alongside their own AI agent.",
+    tags: ["Next.js", "React", "TypeScript", ".NET", "PostgreSQL", "Gemini"],
+    link: "https://github.com/Martinmiranda9/AgroNexo",
+    slug: "agronexo-app",
+    githubUrl: "https://github.com/Martinmiranda9/AgroNexo",
+    liveUrl: "https://agro-nexo.vercel.app",
+    caseStudy: {
+      challenge:
+        "A farmer works with agronomists, accountants, lawyers and investors, but each of them handles their part separately, across spreadsheets, voice notes and paperwork. Finding the right professional depends on word of mouth and, even with the team in place, nobody sees the whole farm.",
+      approach:
+        "Built a multi-tenant platform with Next.js 15 and React 19 on the frontend and a .NET 8 API following Clean Architecture on top of PostgreSQL and PostGIS. Farmers describe what they need in their own words; the AI agent (Gemini) interprets it and a scoring engine ranks professionals by proximity, verified license, specialty, experience and availability. Once the professional accepts, they join the farm's workspace and the whole team works on the same data. The project is still in development and the screenshots show sample data.",
+      features: [
+        {
+          title: "AI Agent Search",
+          description:
+            "Farmers write what they need and the agent detects profession, area, hectares, crops and urgency. It recommends professionals and explains why they fit.",
+        },
+        {
+          title: "Two-sided Matching",
+          description:
+            "The AI drafts the request brief and the professional accepts or declines it from their own panel. Contact details are shared only once both sides agree.",
+        },
+        {
+          title: "Collaborative Farm Workspace",
+          description:
+            "Farmer, agronomist, accountant, lawyer and investor work on the same farm, each with the permissions of their role.",
+        },
+        {
+          title: "A Personal AI Agent for Everyone",
+          description:
+            "Farmers and professionals each have their own AI agent, working together with them inside the farm's workspace.",
+        },
+        {
+          title: "Campaign Dashboard",
+          description:
+            "Sown area, labor progress, crops, upcoming harvests and recent team activity on a single screen.",
+        },
+        {
+          title: "Plots and Work Orders",
+          description:
+            "Plots drawn on satellite imagery or imported from KMZ/KML, and orders with inputs, assignee, PDF and a link for contractors without an account.",
+        },
+        {
+          title: "Accountant Workspace",
+          description:
+            "Tax status per taxpayer ID, due dates, monthly documents and a client portfolio that surfaces what needs attention first.",
+        },
+      ],
+      thumbnail: "/images/agronexo-app/login.webp",
+      screenshots: [
+        "/images/agronexo-app/busqueda-ia.webp",
+        "/images/agronexo-app/resultados-ia.webp",
+        "/images/agronexo-app/solicitudes-profesional.webp",
+        "/images/agronexo-app/dashboard-campo.webp",
+        "/images/agronexo-app/ordenes-equipo.webp",
+        "/images/agronexo-app/lotes-mapa.webp",
+        "/images/agronexo-app/cosecha.webp",
+        "/images/agronexo-app/contador.webp",
+      ],
+    },
+  },
+  {
     title: "Ley Clara",
     description:
       "AI-powered legal platform that translates complex laws into plain language and provides advanced tools for legal professionals.",

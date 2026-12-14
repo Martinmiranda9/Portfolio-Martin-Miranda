@@ -140,6 +140,44 @@
           ]
         }
       },
+      "agronexoApp": {
+        "title": "AgroNexo · Plataforma",
+        "description": "Productores y profesionales se encuentran y trabajan en un espacio colaborativo, cada uno junto a su propio agente de IA.",
+        "caseStudy": {
+          "challenge": "Un productor trabaja con agrónomos, contadores, abogados e inversores, pero cada uno lleva su parte por separado, entre planillas, audios y papeles. Encontrar al profesional indicado depende del boca en boca y, con el equipo ya armado, nadie ve el campo completo.",
+          "approach": "Desarrollé una plataforma multi-tenant con Next.js 15 y React 19 en el frontend y una API en .NET 8 con Clean Architecture sobre PostgreSQL y PostGIS. El productor cuenta con sus palabras qué necesita; el agente de IA (Gemini) lo interpreta y un motor de puntaje ordena a los profesionales por cercanía, matrícula verificada, especialidad, experiencia y disponibilidad. Cuando el profesional acepta, se suma al espacio del campo y todo el equipo trabaja sobre los mismos datos. El proyecto sigue en desarrollo y las capturas muestran datos de ejemplo.",
+          "features": [
+            {
+              "title": "Búsqueda con agente de IA",
+              "description": "El productor escribe qué necesita y el agente detecta profesión, zona, hectáreas, cultivos y urgencia. Recomienda profesionales y explica por qué encajan."
+            },
+            {
+              "title": "Match entre las dos partes",
+              "description": "La IA redacta la ficha del pedido y el profesional la acepta o la rechaza desde su panel. El contacto se comparte recién cuando hay acuerdo."
+            },
+            {
+              "title": "Espacio colaborativo por campo",
+              "description": "Productor, agrónomo, contador, abogado e inversor trabajan sobre el mismo campo, cada uno con los permisos de su rol."
+            },
+            {
+              "title": "Un agente de IA para cada uno",
+              "description": "Productores y profesionales tienen su propio agente de IA, que trabaja en conjunto con cada uno dentro del espacio del campo."
+            },
+            {
+              "title": "Tablero de campaña",
+              "description": "Superficie sembrada, avance de labores, cultivos, próximas cosechas y actividad reciente del equipo en una sola pantalla."
+            },
+            {
+              "title": "Lotes y órdenes de trabajo",
+              "description": "Lotes dibujados sobre imagen satelital o importados desde KMZ/KML, y órdenes con insumos, responsable, PDF y un link para el contratista sin cuenta."
+            },
+            {
+              "title": "Espacio del contador",
+              "description": "Estado fiscal por CUIT, vencimientos, documentos del mes y una cartera que muestra primero lo que hay que atender."
+            }
+          ]
+        }
+      },
       "leyclara": {
         "title": "Ley Clara",
         "description": "Plataforma legal impulsada por IA que traduce leyes complejas a lenguaje claro y ofrece herramientas avanzadas para profesionales del derecho.",
